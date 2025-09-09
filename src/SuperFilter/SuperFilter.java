@@ -1,3 +1,5 @@
+package SuperFilter;
+
 public class SuperFilter {
     public static <T> T[] filter(T[] array, Filter<T> filter) {
         Class<?> componentType = array.getClass().getComponentType();
